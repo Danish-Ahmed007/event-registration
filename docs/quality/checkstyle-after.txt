@@ -1,0 +1,287 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 24986 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -----------------< com.conference:event-registration >------------------
+[INFO] Building event-registration 1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- checkstyle:3.3.1:check (default-cli) @ event-registration ---
+[WARNING] Could not transfer metadata /.meta/prefixes.txt from/to jvnet-nexus-releases (https://maven.java.net/content/repositories/releases/): PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+[WARNING] src\main\java\com\conference\Main.java:[15,1] (javadoc) MissingJavadocType: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\Main.java:[16,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\Main.java:[17,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\Main.java:[18,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\Main.java:[19,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\Main.java:[21,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\Main.java:[21,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\Main.java:[23,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[25,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[26,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[27,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[28,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[29,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[31,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[33,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[34,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[35,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[36,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[38,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[39,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[41,9] (indentation) Indentation: 'for' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[42,13] (indentation) Indentation: 'for' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\Main.java:[43,13] (indentation) Indentation: 'for' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\Main.java:[44,13] (indentation) Indentation: 'for' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\Main.java:[45,9] (indentation) Indentation: 'for rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[47,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[50,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[51,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[53,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[54,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[55,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[56,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[59,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[60,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[61,9] (indentation) Indentation: 'for' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[62,13] (indentation) Indentation: 'for' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\Main.java:[63,9] (indentation) Indentation: 'for rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[64,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\Main.java:[67,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\Main.java:[69,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[72,21] (indentation) Indentation: 'block' child has incorrect indentation level 20, expected level should be 18.
+[WARNING] src\main\java\com\conference\Main.java:[73,21] (indentation) Indentation: 'block' child has incorrect indentation level 20, expected level should be 18.
+[WARNING] src\main\java\com\conference\Main.java:[75,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[8,1] (javadoc) MissingJavadocType: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[9,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[11,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[12,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[13,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[16,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[17,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[18,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[20,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[20,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[21,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[22,9] (indentation) Indentation: 'for' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[23,13] (indentation) Indentation: 'if' has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[24,17] (indentation) Indentation: 'if' child has incorrect indentation level 16, expected level should be 8.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[25,13] (indentation) Indentation: 'if rcurly' has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[26,9] (indentation) Indentation: 'for rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[27,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[28,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[4,1] (javadoc) MissingJavadocType: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[5,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[6,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[7,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[9,5] (indentation) Indentation: 'ctor def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[9,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[10,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[11,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[12,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[13,5] (indentation) Indentation: 'ctor def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[15,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[16,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[17,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[19,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[20,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[21,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[23,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[24,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[25,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[27,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[29,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[30,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[4,1] (javadoc) MissingJavadocType: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[5,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[6,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[8,5] (indentation) Indentation: 'ctor def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[8,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[9,9] (indentation) Indentation: 'if' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[10,13] (indentation) Indentation: 'if' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[11,9] (indentation) Indentation: 'if rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[12,9] (indentation) Indentation: 'if' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[13,13] (indentation) Indentation: 'if' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[14,9] (indentation) Indentation: 'if rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[15,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[16,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[17,5] (indentation) Indentation: 'ctor def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[19,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[20,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[21,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[23,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[24,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[25,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[8,1] (javadoc) MissingJavadocType: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[9,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[10,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[11,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[13,5] (indentation) Indentation: 'ctor def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[14,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[15,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[16,5] (indentation) Indentation: 'ctor def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[18,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[19,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[20,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[22,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[23,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[24,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[26,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[27,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[28,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[20,1] (javadoc) MissingJavadocType: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[21,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[22,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[23,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[24,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[27,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[29,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[30,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[31,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[32,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[35,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[39,5] (indentation) Indentation: 'ctor def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[39,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[41,9] (indentation) Indentation: 'if' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[42,13] (indentation) Indentation: 'if' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[43,9] (indentation) Indentation: 'if rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[44,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[45,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[46,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[47,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[48,5] (indentation) Indentation: 'ctor def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[50,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[50,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[51,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[52,9] (indentation) Indentation: 'for' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[53,13] (indentation) Indentation: 'for' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[54,9] (indentation) Indentation: 'for rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[55,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[59,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[59,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[61,9] (indentation) Indentation: 'if' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[62,13] (indentation) Indentation: 'if' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[63,9] (indentation) Indentation: 'if rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[64,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[65,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[66,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[67,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[70,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[70,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[71,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[72,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[73,9] (indentation) Indentation: 'if' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[74,13] (indentation) Indentation: 'if' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[75,9] (indentation) Indentation: 'if rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[76,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[80,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[81,9] (indentation) Indentation: 'try' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[82,13] (indentation) Indentation: 'while' has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[83,17] (indentation) Indentation: 'while' child has incorrect indentation level 16, expected level should be 8.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[84,17] (indentation) Indentation: 'if' has incorrect indentation level 16, expected level should be 8.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[85,21] (indentation) Indentation: 'if' child has incorrect indentation level 20, expected level should be 10.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[86,17] (indentation) Indentation: 'if rcurly' has incorrect indentation level 16, expected level should be 8.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[87,13] (indentation) Indentation: 'while rcurly' has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[88,9] (indentation) Indentation: 'try rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[89,13] (indentation) Indentation: 'catch' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[90,9] (indentation) Indentation: 'catch rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[91,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[95,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[96,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[97,9] (indentation) Indentation: 'try' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[98,13] (indentation) Indentation: 'try' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[99,13] (indentation) Indentation: 'try' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[100,13] (indentation) Indentation: 'try' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[102,13] (indentation) Indentation: 'try' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[103,13] (indentation) Indentation: 'try' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[104,13] (indentation) Indentation: 'try' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[105,9] (indentation) Indentation: 'try rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[107,13] (indentation) Indentation: 'catch' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[109,13] (indentation) Indentation: 'catch' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[110,9] (indentation) Indentation: 'catch rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[111,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\DuplicateRegistrationException.java:[4,1] (javadoc) MissingJavadocType: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\session\DuplicateRegistrationException.java:[5,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\DuplicateRegistrationException.java:[7,5] (indentation) Indentation: 'ctor def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\DuplicateRegistrationException.java:[8,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\DuplicateRegistrationException.java:[9,5] (indentation) Indentation: 'ctor def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[9,1] (javadoc) MissingJavadocType: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\session\Session.java:[10,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[11,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[12,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[16,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[18,5] (indentation) Indentation: 'ctor def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[18,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\session\Session.java:[19,9] (indentation) Indentation: 'if' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[20,13] (indentation) Indentation: 'if' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\session\Session.java:[21,9] (indentation) Indentation: 'if rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[22,9] (indentation) Indentation: 'if' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[23,13] (indentation) Indentation: 'if' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\session\Session.java:[24,9] (indentation) Indentation: 'if rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[25,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[26,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[27,5] (indentation) Indentation: 'ctor def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[29,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[29,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\session\Session.java:[31,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[32,9] (indentation) Indentation: 'try' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[33,13] (indentation) Indentation: 'if' has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\session\Session.java:[34,17] (indentation) Indentation: 'if' child has incorrect indentation level 16, expected level should be 8.
+[WARNING] src\main\java\com\conference\session\Session.java:[36,13] (indentation) Indentation: 'if rcurly' has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\session\Session.java:[37,13] (indentation) Indentation: 'if' has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\session\Session.java:[38,17] (indentation) Indentation: 'if' child has incorrect indentation level 16, expected level should be 8.
+[WARNING] src\main\java\com\conference\session\Session.java:[39,13] (indentation) Indentation: 'if rcurly' has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\session\Session.java:[40,13] (indentation) Indentation: 'try' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\session\Session.java:[41,9] (indentation) Indentation: 'try rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[43,13] (indentation) Indentation: 'finally' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\session\Session.java:[44,9] (indentation) Indentation: 'finally rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[45,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[47,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[47,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\session\Session.java:[48,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[49,9] (indentation) Indentation: 'try' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[50,13] (indentation) Indentation: 'try' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\session\Session.java:[51,9] (indentation) Indentation: 'try rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[52,13] (indentation) Indentation: 'finally' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\session\Session.java:[53,9] (indentation) Indentation: 'finally rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[54,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[56,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[57,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[58,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[60,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[61,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[62,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[65,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[66,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[67,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[70,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[71,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[72,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\SessionFullException.java:[4,1] (javadoc) MissingJavadocType: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\session\SessionFullException.java:[5,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\SessionFullException.java:[7,5] (indentation) Indentation: 'ctor def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\SessionFullException.java:[8,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\SessionFullException.java:[9,5] (indentation) Indentation: 'ctor def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[7,1] (javadoc) MissingJavadocType: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[8,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[11,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[11,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[12,9] (indentation) Indentation: 'if' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[13,13] (indentation) Indentation: 'if' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[14,9] (indentation) Indentation: 'if rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[15,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[16,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[18,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[18,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[19,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[20,9] (indentation) Indentation: 'if' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[21,13] (indentation) Indentation: 'if' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[22,9] (indentation) Indentation: 'if rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[23,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[24,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[INFO] You have 270 Checkstyle violations. The maximum number of allowed violations is 100000.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.133 s
+[INFO] Finished at: 2026-12-21T09:28:56+05:00
+[INFO] ------------------------------------------------------------------------

@@ -1,15 +1,14 @@
 package com.conference;
 
-import java.util.ArrayList;
-import java.util.List;
-import java.util.concurrent.CompletableFuture;
-
 import com.conference.records.RecordStore;
 import com.conference.records.RegistrationRecord;
 import com.conference.registration.Participant;
 import com.conference.registration.RegistrationService;
 import com.conference.session.Session;
 import com.conference.session.SessionManager;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.concurrent.CompletableFuture;
 
 // Demonstrates the Event Registration System: modules, concurrent
 // producer-consumer registration, capacity limits, duplicates and records.
@@ -27,13 +26,15 @@ public class Main {
         SessionManager sessionManager = new SessionManager();
         sessionManager.addSession(new Session("AI", AI_CAPACITY));
         sessionManager.addSession(new Session("CLOUD", CLOUD_CAPACITY));
-        RecordStore recordStore = new RecordStore();
-        RegistrationService service = new RegistrationService(sessionManager, recordStore, CONSUMER_THREADS);
-        System.out.println("Sessions: AI (capacity " + AI_CAPACITY + "), CLOUD (capacity " + CLOUD_CAPACITY + ")");
+        System.out.println("Sessions: AI (capacity " + AI_CAPACITY
+                + "), CLOUD (capacity " + CLOUD_CAPACITY + ")");
         System.out.println("Registration service with " + CONSUMER_THREADS + " consumer threads");
 
         System.out.println();
-        System.out.println("=== 2) Concurrent producer-consumer registration with CompletableFuture ===");
+        System.out.println("=== 2) Concurrent producer-consumer registration ===");
+        RecordStore recordStore = new RecordStore();
+        RegistrationService service =
+                new RegistrationService(sessionManager, recordStore, CONSUMER_THREADS);
         service.start();
         List<CompletableFuture<Void>> outcomes = new ArrayList<>();
         // Producer: main thread queues every participant for both sessions at once.
@@ -46,13 +47,14 @@ public class Main {
         outcomes.add(printOutcome(service.submit(new Participant("P1", "Participant1"), "AI")));
 
         // wait for every request to finish before reading the records
-        CompletableFuture.allOf(outcomes.toArray(new CompletableFuture[0])).join();
+        CompletableFuture.allOf(outcomes.toArray(new CompletableFuture<?>[0])).join();
         service.shutdown();
 
         System.out.println();
         System.out.println("=== 3) Session capacity check (lock prevents overbooking) ===");
         System.out.println("AI    : " + recordStore.countForSession("AI") + " / " + AI_CAPACITY);
-        System.out.println("CLOUD : " + recordStore.countForSession("CLOUD") + " / " + CLOUD_CAPACITY);
+        System.out.println("CLOUD : " + recordStore.countForSession("CLOUD")
+                + " / " + CLOUD_CAPACITY);
 
         System.out.println();
         System.out.println("=== 4) Registration records ===");
@@ -62,7 +64,8 @@ public class Main {
     }
 
     // thenAccept runs when a consumer confirms the seat; exceptionally runs when it is rejected.
-    private static CompletableFuture<Void> printOutcome(CompletableFuture<RegistrationRecord> future) {
+    private static CompletableFuture<Void> printOutcome(
+            CompletableFuture<RegistrationRecord> future) {
         return future
                 .thenAccept(rec -> System.out.println("CONFIRMED " + rec))
                 .exceptionally(ex -> {

@@ -26,11 +26,13 @@ public class Session {
         this.capacity = capacity;
     }
 
-    public void register(String participantId) throws DuplicateRegistrationException, SessionFullException {
+    public void register(String participantId)
+            throws DuplicateRegistrationException, SessionFullException {
         lock.lock();
         try {
             if (isRegistered(participantId)) {
-                throw new DuplicateRegistrationException(participantId + " already registered for " + id);
+                throw new DuplicateRegistrationException(
+                        participantId + " already registered for " + id);
             }
             if (isFull()) {
                 throw new SessionFullException("Session " + id + " is full");

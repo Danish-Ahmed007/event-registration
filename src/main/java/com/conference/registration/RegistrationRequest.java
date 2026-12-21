@@ -1,8 +1,7 @@
 package com.conference.registration;
 
-import java.util.concurrent.CompletableFuture;
-
 import com.conference.records.RegistrationRecord;
+import java.util.concurrent.CompletableFuture;
 
 // One item in the producer-consumer queue: a participant asking for a seat in a session.
 // The future lets the producer get the result later, once a consumer has processed it.
