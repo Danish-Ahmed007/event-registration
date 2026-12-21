@@ -2,14 +2,23 @@ package com.conference.session;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.concurrent.locks.ReentrantLock;
 
-// GREEN phase: simplest code that makes the tests pass.
+// One conference session: holds its registered participants and enforces
+// the capacity and no-duplicate rules, safely under concurrent registrations.
 public class Session {
     private final String id;
     private final int capacity;
     private final List<String> participantIds = new ArrayList<>();
 
+    // The duplicate check, the capacity check and the add must happen as one step.
+    // Without the lock two threads could both see one free seat and both take it.
+    private final ReentrantLock lock = new ReentrantLock();
+
     public Session(String id, int capacity) {
+        if (id == null || id.isBlank()) {
+            throw new IllegalArgumentException("Session id is required");
+        }
         if (capacity <= 0) {
             throw new IllegalArgumentException("Capacity must be positive");
         }
@@ -17,19 +26,29 @@ public class Session {
         this.capacity = capacity;
     }
 
-    public synchronized void register(String participantId)
-            throws DuplicateRegistrationException, SessionFullException {
-        if (participantIds.contains(participantId)) {
-            throw new DuplicateRegistrationException(participantId + " already registered for " + id);
+    public void register(String participantId) throws DuplicateRegistrationException, SessionFullException {
+        lock.lock();
+        try {
+            if (isRegistered(participantId)) {
+                throw new DuplicateRegistrationException(participantId + " already registered for " + id);
+            }
+            if (isFull()) {
+                throw new SessionFullException("Session " + id + " is full");
+            }
+            participantIds.add(participantId);
+        } finally {
+            // finally makes sure the lock is released even when an exception is thrown
+            lock.unlock();
         }
-        if (participantIds.size() >= capacity) {
-            throw new SessionFullException("Session " + id + " is full");
-        }
-        participantIds.add(participantId);
     }
 
-    public synchronized int getRegisteredCount() {
-        return participantIds.size();
+    public int getRegisteredCount() {
+        lock.lock();
+        try {
+            return participantIds.size();
+        } finally {
+            lock.unlock();
+        }
     }
 
     public String getId() {
@@ -38,5 +57,15 @@ public class Session {
 
     public int getCapacity() {
         return capacity;
+    }
+
+    // Called only while the lock is held.
+    private boolean isRegistered(String participantId) {
+        return participantIds.contains(participantId);
+    }
+
+    // Called only while the lock is held.
+    private boolean isFull() {
+        return participantIds.size() >= capacity;
     }
 }
