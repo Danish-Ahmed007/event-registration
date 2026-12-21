@@ -1,0 +1,13 @@
+.\src\main\java\com\conference\Main.java:49: warning: [rawtypes] found raw type: CompletableFuture
+        CompletableFuture.allOf(outcomes.toArray(new CompletableFuture[0])).join();
+                                                     ^
+  missing type arguments for generic class CompletableFuture<T>
+  where T is a type-variable:
+    T extends Object declared in class CompletableFuture
+.\src\main\java\com\conference\session\DuplicateRegistrationException.java:4: warning: [serial] serializable class DuplicateRegistrationException has no definition of serialVersionUID
+public class DuplicateRegistrationException extends Exception {
+       ^
+.\src\main\java\com\conference\session\SessionFullException.java:4: warning: [serial] serializable class SessionFullException has no definition of serialVersionUID
+public class SessionFullException extends Exception {
+       ^
+3 warnings

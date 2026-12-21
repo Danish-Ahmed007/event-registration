@@ -1,0 +1,697 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 24986 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-checkstyle-plugin/3.3.1/maven-checkstyle-plugin-3.3.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-checkstyle-plugin/3.3.1/maven-checkstyle-plugin-3.3.1.pom (15 kB at 48 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/40/maven-plugins-40.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/40/maven-plugins-40.pom (8.1 kB at 96 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/40/maven-parent-40.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/40/maven-parent-40.pom (49 kB at 597 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/apache/30/apache-30.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/apache/30/apache-30.pom (23 kB at 401 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-checkstyle-plugin/3.3.1/maven-checkstyle-plugin-3.3.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-checkstyle-plugin/3.3.1/maven-checkstyle-plugin-3.3.1.jar (99 kB at 1.3 MB/s)
+[INFO] 
+[INFO] -----------------< com.conference:event-registration >------------------
+[INFO] Building event-registration 1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- checkstyle:3.3.1:check (default-cli) @ event-registration ---
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-api/3.1.1/maven-reporting-api-3.1.1.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sink-api/1.11.1/doxia-sink-api-1.11.1.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-impl/3.2.0/maven-reporting-impl-3.2.0.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-core/1.11.1/doxia-core-1.11.1.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-integration-tools/1.11.1/doxia-integration-tools-1.11.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-api/3.1.1/maven-reporting-api-3.1.1.pom (3.8 kB at 55 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-resources/1.1.0/plexus-resources-1.1.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sink-api/1.11.1/doxia-sink-api-1.11.1.pom (1.6 kB at 12 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-resources/1.1.0/plexus-resources-1.1.0.pom (3.2 kB at 72 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-integration-tools/1.11.1/doxia-integration-tools-1.11.1.pom (6.0 kB at 43 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-impl/3.2.0/maven-reporting-impl-3.2.0.pom (7.6 kB at 53 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-core/1.11.1/doxia-core-1.11.1.pom (4.5 kB at 32 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia/1.11.1/doxia-1.11.1.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sitetools/1.11.1/doxia-sitetools-1.11.1.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.5.1/plexus-utils-3.5.1.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-i18n/1.0-beta-10/plexus-i18n-1.0-beta-10.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sitetools/1.11.1/doxia-sitetools-1.11.1.pom (14 kB at 316 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia/1.11.1/doxia-1.11.1.pom (18 kB at 354 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.5.1/plexus-utils-3.5.1.pom (8.8 kB at 199 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/puppycrawl/tools/checkstyle/9.3/checkstyle-9.3.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/10/plexus-10.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-i18n/1.0-beta-10/plexus-i18n-1.0-beta-10.pom (2.1 kB at 38 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-components/1.1.12/plexus-components-1.1.12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/10/plexus-10.pom (25 kB at 498 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-components/1.1.12/plexus-components-1.1.12.pom (3.0 kB at 67 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.pom (31 kB at 578 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/javax/xml/bind/jaxb-api/2.3.1/jaxb-api-2.3.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/puppycrawl/tools/checkstyle/9.3/checkstyle-9.3.pom (142 kB at 2.6 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-core/3.1.0/maven-core-3.1.0.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/3.1.0/maven-artifact-3.1.0.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-plugin-api/3.1.0/maven-plugin-api-3.1.0.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.7.1/junit-bom-5.7.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/javax/xml/bind/jaxb-api/2.3.1/jaxb-api-2.3.1.pom (20 kB at 492 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/javax/xml/bind/jaxb-api-parent/2.3.1/jaxb-api-parent-2.3.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-core/3.1.0/maven-core-3.1.0.pom (6.9 kB at 157 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven/3.1.0/maven-3.1.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/3.1.0/maven-artifact-3.1.0.pom (1.6 kB at 33 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-plugin-api/3.1.0/maven-plugin-api-3.1.0.pom (3.0 kB at 63 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.7.1/junit-bom-5.7.1.pom (5.1 kB at 106 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-utils/3.3.4/maven-shared-utils-3.3.4.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/javax/xml/bind/jaxb-api-parent/2.3.1/jaxb-api-parent-2.3.1.pom (8.1 kB at 159 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven/3.1.0/maven-3.1.0.pom (22 kB at 454 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/net/java/jvnet-parent/5/jvnet-parent-5.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-utils/3.3.4/maven-shared-utils-3.3.4.pom (5.8 kB at 119 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-decoration-model/1.11.1/doxia-decoration-model-1.11.1.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-site-renderer/1.11.1/doxia-site-renderer-1.11.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/net/java/jvnet-parent/5/jvnet-parent-5.pom (8.9 kB at 141 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-container-default/2.1.0/plexus-container-default-2.1.0.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-logging-api/1.11.1/doxia-logging-api-1.11.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-decoration-model/1.11.1/doxia-decoration-model-1.11.1.pom (3.4 kB at 51 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.8.1/commons-lang3-3.8.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-site-renderer/1.11.1/doxia-site-renderer-1.11.1.pom (7.7 kB at 112 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-text/1.3/commons-text-1.3.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-logging-api/1.11.1/doxia-logging-api-1.11.1.pom (1.6 kB at 26 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-container-default/2.1.0/plexus-container-default-2.1.0.pom (3.0 kB at 49 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore/4.4.14/httpcore-4.4.14.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-api/3.0/maven-reporting-api-3.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.pom (6.6 kB at 94 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-client/4.5.13/httpcomponents-client-4.5.13.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-api/3.0/maven-reporting-api-3.0.pom (2.4 kB at 38 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore/4.4.14/httpcore-4.4.14.pom (5.0 kB at 79 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/15/maven-shared-components-15.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-core/4.4.14/httpcomponents-core-4.4.14.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-client/4.5.13/httpcomponents-client-4.5.13.pom (16 kB at 282 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-parent/11/httpcomponents-parent-11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/15/maven-shared-components-15.pom (9.3 kB at 156 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-core/4.4.14/httpcomponents-core-4.4.14.pom (13 kB at 212 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/16/maven-parent-16.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-parent/11/httpcomponents-parent-11.pom (35 kB at 510 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.6/commons-io-2.6.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.8.1/commons-lang3-3.8.1.pom (28 kB at 117 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/47/commons-parent-47.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/16/maven-parent-16.pom (23 kB at 394 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/2.2.1/maven-artifact-2.2.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.6/commons-io-2.6.pom (14 kB at 255 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model/2.2.1/maven-model-2.2.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/47/commons-parent-47.pom (78 kB at 1.2 MB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/2.2.1/maven-artifact-2.2.1.pom (1.6 kB at 33 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-container-default/1.0-alpha-9/plexus-container-default-1.0-alpha-9.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.26/plexus-interpolation-1.26.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-component-annotations/2.0.0/plexus-component-annotations-2.0.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model/2.2.1/maven-model-2.2.1.pom (3.2 kB at 77 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/info/picocli/picocli/4.6.2/picocli-4.6.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-container-default/1.0-alpha-9/plexus-container-default-1.0-alpha-9.pom (1.2 kB at 29 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-text/1.3/commons-text-1.3.pom (14 kB at 40 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.26/plexus-interpolation-1.26.pom (2.7 kB at 60 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-component-annotations/2.0.0/plexus-component-annotations-2.0.0.pom (750 B at 16 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-containers/1.0.3/plexus-containers-1.0.3.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/45/commons-parent-45.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/antlr/antlr4-runtime/4.9.3/antlr4-runtime-4.9.3.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-containers/2.0.0/plexus-containers-2.0.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/info/picocli/picocli/4.6.2/picocli-4.6.2.pom (1.4 kB at 32 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-beanutils/commons-beanutils/1.9.4/commons-beanutils-1.9.4.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-containers/1.0.3/plexus-containers-1.0.3.pom (492 B at 9.3 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/antlr/antlr4-runtime/4.9.3/antlr4-runtime-4.9.3.pom (3.6 kB at 74 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-containers/2.0.0/plexus-containers-2.0.0.pom (4.8 kB at 98 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/45/commons-parent-45.pom (73 kB at 1.3 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/1.0.4/plexus-1.0.4.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/antlr/antlr4-master/4.9.3/antlr4-master-4.9.3.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/guava/guava/31.0.1-jre/guava-31.0.1-jre.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/reflections/reflections/0.10.2/reflections-0.10.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-beanutils/commons-beanutils/1.9.4/commons-beanutils-1.9.4.pom (18 kB at 346 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/net/sf/saxon/Saxon-HE/10.6/Saxon-HE-10.6.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/antlr/antlr4-master/4.9.3/antlr4-master-4.9.3.pom (4.4 kB at 80 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/reflections/reflections/0.10.2/reflections-0.10.2.pom (9.3 kB at 166 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/guava/guava/31.0.1-jre/guava-31.0.1-jre.pom (11 kB at 183 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/1.0.4/plexus-1.0.4.pom (5.7 kB at 93 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/net/sf/saxon/Saxon-HE/10.6/Saxon-HE-10.6.pom (2.6 kB at 59 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model/3.1.0/maven-model-3.1.0.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings/3.1.0/maven-settings-3.1.0.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/31.0.1-jre/guava-parent-31.0.1-jre.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings-builder/3.1.0/maven-settings-builder-3.1.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model/3.1.0/maven-model-3.1.0.pom (3.8 kB at 72 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings/3.1.0/maven-settings-3.1.0.pom (1.8 kB at 35 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/31.0.1-jre/guava-parent-31.0.1-jre.pom (14 kB at 266 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings-builder/3.1.0/maven-settings-builder-3.1.0.pom (2.3 kB at 44 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model-builder/3.1.0/maven-model-builder-3.1.0.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-aether-provider/3.1.0/maven-aether-provider-3.1.0.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-repository-metadata/3.1.0/maven-repository-metadata-3.1.0.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/aether/aether-impl/0.9.0.M2/aether-impl-0.9.0.M2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model-builder/3.1.0/maven-model-builder-3.1.0.pom (2.5 kB at 51 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-aether-provider/3.1.0/maven-aether-provider-3.1.0.pom (3.5 kB at 71 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-repository-metadata/3.1.0/maven-repository-metadata-3.1.0.pom (1.9 kB at 35 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/aether/aether-impl/0.9.0.M2/aether-impl-0.9.0.M2.pom (3.3 kB at 64 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/aether/aether-api/0.9.0.M2/aether-api-0.9.0.M2.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/aether/aether-util/0.9.0.M2/aether-util-0.9.0.M2.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/aether/aether/0.9.0.M2/aether-0.9.0.M2.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.16/plexus-interpolation-1.16.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/aether/aether-api/0.9.0.M2/aether-api-0.9.0.M2.pom (1.7 kB at 37 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/aether/aether-util/0.9.0.M2/aether-util-0.9.0.M2.pom (2.0 kB at 43 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/aether/aether/0.9.0.M2/aether-0.9.0.M2.pom (28 kB at 664 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-classworlds/2.4.2/plexus-classworlds-2.4.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.16/plexus-interpolation-1.16.pom (1.0 kB at 22 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-components/1.3/plexus-components-1.3.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-skin-model/1.11.1/doxia-skin-model-1.11.1.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-xhtml/1.11.1/doxia-module-xhtml-1.11.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-classworlds/2.4.2/plexus-classworlds-2.4.2.pom (3.5 kB at 65 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-skin-model/1.11.1/doxia-skin-model-1.11.1.pom (3.0 kB at 69 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-components/1.3/plexus-components-1.3.pom (3.1 kB at 68 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/3.0.1/plexus-3.0.1.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/3.3/plexus-3.3.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-xhtml5/1.11.1/doxia-module-xhtml5-1.11.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-xhtml/1.11.1/doxia-module-xhtml-1.11.1.pom (2.0 kB at 43 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-modules/1.11.1/doxia-modules-1.11.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/3.0.1/plexus-3.0.1.pom (19 kB at 380 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-xhtml5/1.11.1/doxia-module-xhtml5-1.11.1.pom (2.0 kB at 37 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-container-default/1.0-alpha-30/plexus-container-default-1.0-alpha-30.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/3.3/plexus-3.3.pom (20 kB at 326 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-velocity/1.2/plexus-velocity-1.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-modules/1.11.1/doxia-modules-1.11.1.pom (2.7 kB at 50 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/velocity/velocity-tools/2.0/velocity-tools-2.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-container-default/1.0-alpha-30/plexus-container-default-1.0-alpha-30.pom (3.5 kB at 55 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-containers/1.0-alpha-30/plexus-containers-1.0-alpha-30.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/velocity/velocity-tools/2.0/velocity-tools-2.0.pom (18 kB at 249 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-collections/commons-collections/3.2.2/commons-collections-3.2.2.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/xbean/xbean-reflect/3.7/xbean-reflect-3.7.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-collections/commons-collections/3.2.2/commons-collections-3.2.2.pom (12 kB at 191 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/xbean/xbean-reflect/3.7/xbean-reflect-3.7.pom (5.1 kB at 83 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/collections/google-collections/1.0/google-collections-1.0.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/xbean/xbean/3.7/xbean-3.7.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/collections/google-collections/1.0/google-collections-1.0.pom (2.5 kB at 42 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-velocity/1.2/plexus-velocity-1.2.pom (2.8 kB at 12 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/google/1/google-1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/xbean/xbean/3.7/xbean-3.7.pom (15 kB at 238 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.7/commons-lang3-3.7.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/geronimo/genesis/genesis-java5-flava/2.0/genesis-java5-flava-2.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-containers/1.0-alpha-30/plexus-containers-1.0-alpha-30.pom (1.9 kB at 9.9 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/google/1/google-1.pom (1.6 kB at 24 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/geronimo/genesis/genesis-java5-flava/2.0/genesis-java5-flava-2.0.pom (5.5 kB at 90 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.2/commons-logging-1.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.pom (5.0 kB at 84 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/geronimo/genesis/genesis-default-flava/2.0/genesis-default-flava-2.0.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-core/4.4.13/httpcomponents-core-4.4.13.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.2/commons-logging-1.2.pom (19 kB at 315 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/34/commons-parent-34.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-core/4.4.13/httpcomponents-core-4.4.13.pom (13 kB at 212 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/geronimo/genesis/genesis-default-flava/2.0/genesis-default-flava-2.0.pom (18 kB at 270 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/geronimo/genesis/genesis/2.0/genesis-2.0.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/geronimo/genesis/genesis/2.0/genesis-2.0.pom (18 kB at 312 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/34/commons-parent-34.pom (56 kB at 823 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.pom (2.4 kB at 40 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/26.0-android/guava-parent-26.0-android.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.7/commons-lang3-3.7.pom (28 kB at 123 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/checkerframework/checker-qual/3.12.0/checker-qual-3.12.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.pom (4.3 kB at 82 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/26.0-android/guava-parent-26.0-android.pom (10 kB at 221 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.pom (2.3 kB at 44 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/j2objc/j2objc-annotations/1.3/j2objc-annotations-1.3.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.7.1/error_prone_annotations-2.7.1.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/javassist/javassist/3.28.0-GA/javassist-3.28.0-GA.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/checkerframework/checker-qual/3.12.0/checker-qual-3.12.0.pom (2.1 kB at 45 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/1.7.32/slf4j-api-1.7.32.pom
+[WARNING] Could not transfer metadata /.meta/prefixes.txt from/to jvnet-nexus-releases (https://maven.java.net/content/repositories/releases/): PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/javax/activation/javax.activation-api/1.2.0/javax.activation-api-1.2.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/javassist/javassist/3.28.0-GA/javassist-3.28.0-GA.pom (11 kB at 277 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/j2objc/j2objc-annotations/1.3/j2objc-annotations-1.3.pom (2.8 kB at 67 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.7.1/error_prone_annotations-2.7.1.pom (2.1 kB at 50 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_parent/2.7.1/error_prone_parent-2.7.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/1.7.32/slf4j-api-1.7.32.pom (3.8 kB at 91 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-parent/1.7.32/slf4j-parent-1.7.32.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/javax/activation/javax.activation-api/1.2.0/javax.activation-api-1.2.0.pom (4.9 kB at 109 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/sun/activation/all/1.2.0/all-1.2.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_parent/2.7.1/error_prone_parent-2.7.1.pom (7.0 kB at 148 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-parent/1.7.32/slf4j-parent-1.7.32.pom (14 kB at 251 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/sun/activation/all/1.2.0/all-1.2.0.pom (18 kB at 264 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/net/java/jvnet-parent/1/jvnet-parent-1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/net/java/jvnet-parent/1/jvnet-parent-1.pom (4.7 kB at 70 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/aether/aether-spi/0.9.0.M2/aether-spi-0.9.0.M2.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-container-default/1.0-alpha-9-stable-1/plexus-container-default-1.0-alpha-9-stable-1.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-collections/commons-collections/3.1/commons-collections-3.1.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-beanutils/commons-beanutils/1.7.0/commons-beanutils-1.7.0.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-digester/commons-digester/1.8/commons-digester-1.8.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/aether/aether-spi/0.9.0.M2/aether-spi-0.9.0.M2.pom (1.8 kB at 28 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-chain/commons-chain/1.1/commons-chain-1.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-container-default/1.0-alpha-9-stable-1/plexus-container-default-1.0-alpha-9-stable-1.pom (3.9 kB at 63 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-collections/commons-collections/3.1/commons-collections-3.1.pom (6.1 kB at 101 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-collections/commons-collections/3.2/commons-collections-3.2.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.1/commons-logging-1.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-beanutils/commons-beanutils/1.7.0/commons-beanutils-1.7.0.pom (357 B at 5.6 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-digester/commons-digester/1.8/commons-digester-1.8.pom (7.0 kB at 103 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/dom4j/dom4j/1.1/dom4j-1.1.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/oro/oro/2.0.8/oro-2.0.8.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-collections/commons-collections/3.2/commons-collections-3.2.pom (11 kB at 204 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-chain/commons-chain/1.1/commons-chain-1.1.pom (6.0 kB at 93 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.1/commons-logging-1.1.pom (6.2 kB at 107 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/velocity/velocity/1.6.2/velocity-1.6.2.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-digester/commons-digester/1.6/commons-digester-1.6.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.0.3/commons-logging-1.0.3.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/dom4j/dom4j/1.1/dom4j-1.1.pom (142 B at 2.9 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/oro/oro/2.0.8/oro-2.0.8.pom (140 B at 2.9 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/velocity/velocity/1.6.2/velocity-1.6.2.pom (11 kB at 236 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-digester/commons-digester/1.6/commons-digester-1.6.pom (974 B at 22 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.0.3/commons-logging-1.0.3.pom (866 B at 20 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-api/3.1.1/maven-reporting-api-3.1.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-api/3.1.1/maven-reporting-api-3.1.1.jar (11 kB at 246 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-impl/3.2.0/maven-reporting-impl-3.2.0.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sink-api/1.11.1/doxia-sink-api-1.11.1.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-core/1.11.1/doxia-core-1.11.1.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-integration-tools/1.11.1/doxia-integration-tools-1.11.1.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-component-annotations/2.1.0/plexus-component-annotations-2.1.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-component-annotations/2.1.0/plexus-component-annotations-2.1.0.jar (4.2 kB at 94 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-resources/1.1.0/plexus-resources-1.1.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-impl/3.2.0/maven-reporting-impl-3.2.0.jar (20 kB at 331 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.5.1/plexus-utils-3.5.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-integration-tools/1.11.1/doxia-integration-tools-1.11.1.jar (47 kB at 806 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-i18n/1.0-beta-10/plexus-i18n-1.0-beta-10.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sink-api/1.11.1/doxia-sink-api-1.11.1.jar (12 kB at 187 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/puppycrawl/tools/checkstyle/9.3/checkstyle-9.3.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-resources/1.1.0/plexus-resources-1.1.0.jar (23 kB at 215 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.5.1/plexus-utils-3.5.1.jar (269 kB at 691 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/javax/xml/bind/jaxb-api/2.3.1/jaxb-api-2.3.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-core/1.11.1/doxia-core-1.11.1.jar (218 kB at 523 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-core/3.1.0/maven-core-3.1.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/javax/xml/bind/jaxb-api/2.3.1/jaxb-api-2.3.1.jar (128 kB at 245 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/3.1.0/maven-artifact-3.1.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-i18n/1.0-beta-10/plexus-i18n-1.0-beta-10.jar (12 kB at 20 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-plugin-api/3.1.0/maven-plugin-api-3.1.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.jar (587 kB at 977 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-utils/3.3.4/maven-shared-utils-3.3.4.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/3.1.0/maven-artifact-3.1.0.jar (52 kB at 87 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-decoration-model/1.11.1/doxia-decoration-model-1.11.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-plugin-api/3.1.0/maven-plugin-api-3.1.0.jar (50 kB at 77 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-site-renderer/1.11.1/doxia-site-renderer-1.11.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-decoration-model/1.11.1/doxia-decoration-model-1.11.1.jar (60 kB at 88 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-logging-api/1.11.1/doxia-logging-api-1.11.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-core/3.1.0/maven-core-3.1.0.jar (563 kB at 829 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-container-default/2.1.0/plexus-container-default-2.1.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-site-renderer/1.11.1/doxia-site-renderer-1.11.1.jar (65 kB at 93 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-text/1.3/commons-text-1.3.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-logging-api/1.11.1/doxia-logging-api-1.11.1.jar (12 kB at 16 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-utils/3.3.4/maven-shared-utils-3.3.4.jar (153 kB at 205 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore/4.4.14/httpcore-4.4.14.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-text/1.3/commons-text-1.3.jar (183 kB at 143 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-container-default/2.1.0/plexus-container-default-2.1.0.jar (230 kB at 180 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.6/commons-io-2.6.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model/2.2.1/maven-model-2.2.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model/2.2.1/maven-model-2.2.1.jar (88 kB at 64 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.26/plexus-interpolation-1.26.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar (780 kB at 570 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/info/picocli/picocli/4.6.2/picocli-4.6.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.6/commons-io-2.6.jar (215 kB at 152 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/antlr/antlr4-runtime/4.9.3/antlr4-runtime-4.9.3.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.26/plexus-interpolation-1.26.jar (85 kB at 58 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-beanutils/commons-beanutils/1.9.4/commons-beanutils-1.9.4.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore/4.4.14/httpcore-4.4.14.jar (328 kB at 223 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/guava/guava/31.0.1-jre/guava-31.0.1-jre.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/puppycrawl/tools/checkstyle/9.3/checkstyle-9.3.jar (2.0 MB at 1.2 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/reflections/reflections/0.10.2/reflections-0.10.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-beanutils/commons-beanutils/1.9.4/commons-beanutils-1.9.4.jar (247 kB at 148 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/net/sf/saxon/Saxon-HE/10.6/Saxon-HE-10.6.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/info/picocli/picocli/4.6.2/picocli-4.6.2.jar (403 kB at 241 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/javax/activation/javax.activation-api/1.2.0/javax.activation-api-1.2.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/antlr/antlr4-runtime/4.9.3/antlr4-runtime-4.9.3.jar (337 kB at 201 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings/3.1.0/maven-settings-3.1.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings/3.1.0/maven-settings-3.1.0.jar (47 kB at 27 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings-builder/3.1.0/maven-settings-builder-3.1.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/reflections/reflections/0.10.2/reflections-0.10.2.jar (130 kB at 75 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-repository-metadata/3.1.0/maven-repository-metadata-3.1.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/javax/activation/javax.activation-api/1.2.0/javax.activation-api-1.2.0.jar (57 kB at 32 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model-builder/3.1.0/maven-model-builder-3.1.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings-builder/3.1.0/maven-settings-builder-3.1.0.jar (41 kB at 23 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-aether-provider/3.1.0/maven-aether-provider-3.1.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-repository-metadata/3.1.0/maven-repository-metadata-3.1.0.jar (30 kB at 17 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/aether/aether-impl/0.9.0.M2/aether-impl-0.9.0.M2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-aether-provider/3.1.0/maven-aether-provider-3.1.0.jar (60 kB at 32 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/aether/aether-api/0.9.0.M2/aether-api-0.9.0.M2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model-builder/3.1.0/maven-model-builder-3.1.0.jar (159 kB at 84 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/aether/aether-util/0.9.0.M2/aether-util-0.9.0.M2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/aether/aether-impl/0.9.0.M2/aether-impl-0.9.0.M2.jar (145 kB at 76 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/org.eclipse.sisu.plexus/0.9.0.M2/org.eclipse.sisu.plexus-0.9.0.M2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/aether/aether-api/0.9.0.M2/aether-api-0.9.0.M2.jar (134 kB at 68 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-classworlds/2.4.2/plexus-classworlds-2.4.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/aether/aether-util/0.9.0.M2/aether-util-0.9.0.M2.jar (134 kB at 66 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-skin-model/1.11.1/doxia-skin-model-1.11.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/org.eclipse.sisu.plexus/0.9.0.M2/org.eclipse.sisu.plexus-0.9.0.M2.jar (210 kB at 103 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-xhtml/1.11.1/doxia-module-xhtml-1.11.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-classworlds/2.4.2/plexus-classworlds-2.4.2.jar (47 kB at 22 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-xhtml5/1.11.1/doxia-module-xhtml5-1.11.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-xhtml/1.11.1/doxia-module-xhtml-1.11.1.jar (17 kB at 8.0 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-velocity/1.2/plexus-velocity-1.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-xhtml5/1.11.1/doxia-module-xhtml5-1.11.1.jar (18 kB at 8.1 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/velocity/velocity-tools/2.0/velocity-tools-2.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-velocity/1.2/plexus-velocity-1.2.jar (8.1 kB at 3.7 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-collections/commons-collections/3.2.2/commons-collections-3.2.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-skin-model/1.11.1/doxia-skin-model-1.11.1.jar (16 kB at 6.7 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/xbean/xbean-reflect/3.7/xbean-reflect-3.7.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/velocity/velocity-tools/2.0/velocity-tools-2.0.jar (347 kB at 131 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/collections/google-collections/1.0/google-collections-1.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/xbean/xbean-reflect/3.7/xbean-reflect-3.7.jar (148 kB at 55 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.2/commons-logging-1.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.2/commons-logging-1.2.jar (62 kB at 22 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-collections/commons-collections/3.2.2/commons-collections-3.2.2.jar (588 kB at 210 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar (4.6 kB at 1.6 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar (2.2 kB at 775 B/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/checkerframework/checker-qual/3.12.0/checker-qual-3.12.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar (20 kB at 6.9 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.7.1/error_prone_annotations-2.7.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.7.1/error_prone_annotations-2.7.1.jar (15 kB at 5.0 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/j2objc/j2objc-annotations/1.3/j2objc-annotations-1.3.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/j2objc/j2objc-annotations/1.3/j2objc-annotations-1.3.jar (8.8 kB at 2.9 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/javassist/javassist/3.28.0-GA/javassist-3.28.0-GA.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/collections/google-collections/1.0/google-collections-1.0.jar (640 kB at 201 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/1.7.32/slf4j-api-1.7.32.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/1.7.32/slf4j-api-1.7.32.jar (42 kB at 13 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/aether/aether-spi/0.9.0.M2/aether-spi-0.9.0.M2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/checkerframework/checker-qual/3.12.0/checker-qual-3.12.0.jar (209 kB at 64 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/javax/annotation/javax.annotation-api/1.2/javax.annotation-api-1.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/aether/aether-spi/0.9.0.M2/aether-spi-0.9.0.M2.jar (18 kB at 5.4 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/javax/enterprise/cdi-api/1.2/cdi-api-1.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/javax/annotation/javax.annotation-api/1.2/javax.annotation-api-1.2.jar (26 kB at 7.9 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/org.eclipse.sisu.inject/0.9.0.M2/org.eclipse.sisu.inject-0.9.0.M2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/javax/enterprise/cdi-api/1.2/cdi-api-1.2.jar (71 kB at 21 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-digester/commons-digester/1.8/commons-digester-1.8.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-digester/commons-digester/1.8/commons-digester-1.8.jar (144 kB at 40 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-chain/commons-chain/1.1/commons-chain-1.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/javassist/javassist/3.28.0-GA/javassist-3.28.0-GA.jar (852 kB at 235 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/dom4j/dom4j/1.1/dom4j-1.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/guava/guava/31.0.1-jre/guava-31.0.1-jre.jar (3.0 MB at 814 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/oro/oro/2.0.8/oro-2.0.8.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-chain/commons-chain/1.1/commons-chain-1.1.jar (90 kB at 24 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/org.eclipse.sisu.inject/0.9.0.M2/org.eclipse.sisu.inject-0.9.0.M2.jar (425 kB at 114 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/oro/oro/2.0.8/oro-2.0.8.jar (65 kB at 17 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/dom4j/dom4j/1.1/dom4j-1.1.jar (457 kB at 114 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/net/sf/saxon/Saxon-HE/10.6/Saxon-HE-10.6.jar (5.8 MB at 1.4 MB/s)
+[WARNING] src\main\java\com\conference\Main.java:[7,1] (imports) CustomImportOrder: Extra separation in import group before 'com.conference.records.RecordStore'
+[WARNING] src\main\java\com\conference\Main.java:[7,1] (imports) CustomImportOrder: Wrong lexicographical order for 'com.conference.records.RecordStore' import. Should be before 'java.util.concurrent.CompletableFuture'.
+[WARNING] src\main\java\com\conference\Main.java:[8,1] (imports) CustomImportOrder: Wrong lexicographical order for 'com.conference.records.RegistrationRecord' import. Should be before 'java.util.concurrent.CompletableFuture'.
+[WARNING] src\main\java\com\conference\Main.java:[9,1] (imports) CustomImportOrder: Wrong lexicographical order for 'com.conference.registration.Participant' import. Should be before 'java.util.concurrent.CompletableFuture'.
+[WARNING] src\main\java\com\conference\Main.java:[10,1] (imports) CustomImportOrder: Wrong lexicographical order for 'com.conference.registration.RegistrationService' import. Should be before 'java.util.concurrent.CompletableFuture'.
+[WARNING] src\main\java\com\conference\Main.java:[11,1] (imports) CustomImportOrder: Wrong lexicographical order for 'com.conference.session.Session' import. Should be before 'java.util.concurrent.CompletableFuture'.
+[WARNING] src\main\java\com\conference\Main.java:[12,1] (imports) CustomImportOrder: Wrong lexicographical order for 'com.conference.session.SessionManager' import. Should be before 'java.util.concurrent.CompletableFuture'.
+[WARNING] src\main\java\com\conference\Main.java:[16,1] (javadoc) MissingJavadocType: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\Main.java:[17,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\Main.java:[18,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\Main.java:[19,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\Main.java:[20,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\Main.java:[22,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\Main.java:[22,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\Main.java:[24,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[26,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[27,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[28,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[29,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[30,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[31] (sizes) LineLength: Line is longer than 100 characters (found 109).
+[WARNING] src\main\java\com\conference\Main.java:[31,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[31,9] (coding) VariableDeclarationUsageDistance: Distance between variable 'service' declaration and its first usage is 5, but allowed 3.  Consider making that variable final if you still need to store its value in advance (before method calls that might have side effects on the original value).
+[WARNING] src\main\java\com\conference\Main.java:[32] (sizes) LineLength: Line is longer than 100 characters (found 115).
+[WARNING] src\main\java\com\conference\Main.java:[32,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[33,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[35,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[36] (sizes) LineLength: Line is longer than 100 characters (found 106).
+[WARNING] src\main\java\com\conference\Main.java:[36,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[37,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[38,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[40,9] (indentation) Indentation: 'for' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[41,13] (indentation) Indentation: 'for' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\Main.java:[42,13] (indentation) Indentation: 'for' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\Main.java:[43,13] (indentation) Indentation: 'for' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\Main.java:[44,9] (indentation) Indentation: 'for rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[46,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[49,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[50,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[52,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[53,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[54,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[55] (sizes) LineLength: Line is longer than 100 characters (found 103).
+[WARNING] src\main\java\com\conference\Main.java:[55,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[57,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[58,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[59,9] (indentation) Indentation: 'for' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[60,13] (indentation) Indentation: 'for' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\Main.java:[61,9] (indentation) Indentation: 'for rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[62,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\Main.java:[65] (sizes) LineLength: Line is longer than 100 characters (found 103).
+[WARNING] src\main\java\com\conference\Main.java:[65,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\Main.java:[66,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\Main.java:[69,21] (indentation) Indentation: 'block' child has incorrect indentation level 20, expected level should be 18.
+[WARNING] src\main\java\com\conference\Main.java:[70,21] (indentation) Indentation: 'block' child has incorrect indentation level 20, expected level should be 18.
+[WARNING] src\main\java\com\conference\Main.java:[72,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[8,1] (javadoc) MissingJavadocType: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[9,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[11,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[12,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[13,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[16,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[17,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[18,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[20,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[20,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[21,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[22,9] (indentation) Indentation: 'for' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[23,13] (indentation) Indentation: 'if' has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[24,17] (indentation) Indentation: 'if' child has incorrect indentation level 16, expected level should be 8.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[25,13] (indentation) Indentation: 'if rcurly' has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[26,9] (indentation) Indentation: 'for rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[27,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\records\RecordStore.java:[28,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[4,1] (javadoc) MissingJavadocType: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[5,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[6,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[7,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[9,5] (indentation) Indentation: 'ctor def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[9,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[10,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[11,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[12,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[13,5] (indentation) Indentation: 'ctor def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[15,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[16,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[17,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[19,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[20,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[21,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[23,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[24,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[25,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[27,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[29,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\records\RegistrationRecord.java:[30,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[4,1] (javadoc) MissingJavadocType: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[5,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[6,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[8,5] (indentation) Indentation: 'ctor def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[8,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[9,9] (indentation) Indentation: 'if' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[10,13] (indentation) Indentation: 'if' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[11,9] (indentation) Indentation: 'if rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[12,9] (indentation) Indentation: 'if' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[13,13] (indentation) Indentation: 'if' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[14,9] (indentation) Indentation: 'if rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[15,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[16,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[17,5] (indentation) Indentation: 'ctor def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[19,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[20,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[21,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[23,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[24,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\Participant.java:[25,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[5,1] (imports) CustomImportOrder: Extra separation in import group before 'com.conference.records.RegistrationRecord'
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[5,1] (imports) CustomImportOrder: Wrong lexicographical order for 'com.conference.records.RegistrationRecord' import. Should be before 'java.util.concurrent.CompletableFuture'.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[9,1] (javadoc) MissingJavadocType: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[10,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[11,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[12,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[14,5] (indentation) Indentation: 'ctor def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[15,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[16,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[17,5] (indentation) Indentation: 'ctor def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[19,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[20,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[21,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[23,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[24,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[25,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[27,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[28,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationRequest.java:[29,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[11,1] (imports) CustomImportOrder: Extra separation in import group before 'com.conference.records.RecordStore'
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[11,1] (imports) CustomImportOrder: Wrong lexicographical order for 'com.conference.records.RecordStore' import. Should be before 'java.util.logging.Logger'.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[12,1] (imports) CustomImportOrder: Wrong lexicographical order for 'com.conference.records.RegistrationRecord' import. Should be before 'java.util.logging.Logger'.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[13,1] (imports) CustomImportOrder: Wrong lexicographical order for 'com.conference.session.DuplicateRegistrationException' import. Should be before 'java.util.logging.Logger'.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[14,1] (imports) CustomImportOrder: Wrong lexicographical order for 'com.conference.session.Session' import. Should be before 'java.util.logging.Logger'.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[15,1] (imports) CustomImportOrder: Wrong lexicographical order for 'com.conference.session.SessionFullException' import. Should be before 'java.util.logging.Logger'.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[16,1] (imports) CustomImportOrder: Wrong lexicographical order for 'com.conference.session.SessionManager' import. Should be before 'java.util.logging.Logger'.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[21,1] (javadoc) MissingJavadocType: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[22,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[23,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[24,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[25,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[28] (sizes) LineLength: Line is longer than 100 characters (found 102).
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[28,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[29,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[30,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[31,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[32,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[35,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[39] (sizes) LineLength: Line is longer than 100 characters (found 107).
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[39,5] (indentation) Indentation: 'ctor def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[39,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[40,9] (indentation) Indentation: 'if' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[41,13] (indentation) Indentation: 'if' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[42,9] (indentation) Indentation: 'if rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[43,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[44,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[45,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[46,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[47,5] (indentation) Indentation: 'ctor def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[49,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[49,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[50,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[51,9] (indentation) Indentation: 'for' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[52,13] (indentation) Indentation: 'for' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[53,9] (indentation) Indentation: 'for rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[54,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[58,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[58,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[60,9] (indentation) Indentation: 'if' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[61,13] (indentation) Indentation: 'if' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[62,9] (indentation) Indentation: 'if rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[63,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[64,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[65,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[66,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[69,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[69,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[70,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[71,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[72,9] (indentation) Indentation: 'if' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[73,13] (indentation) Indentation: 'if' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[74,9] (indentation) Indentation: 'if rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[75,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[79,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[80,9] (indentation) Indentation: 'try' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[81,13] (indentation) Indentation: 'while' has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[82,17] (indentation) Indentation: 'while' child has incorrect indentation level 16, expected level should be 8.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[83,17] (indentation) Indentation: 'if' has incorrect indentation level 16, expected level should be 8.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[84,21] (indentation) Indentation: 'if' child has incorrect indentation level 20, expected level should be 10.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[85,17] (indentation) Indentation: 'if rcurly' has incorrect indentation level 16, expected level should be 8.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[86,13] (indentation) Indentation: 'while rcurly' has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[87,9] (indentation) Indentation: 'try rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[88,13] (indentation) Indentation: 'catch' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[89,9] (indentation) Indentation: 'catch rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[90,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[94,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[95,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[96,9] (indentation) Indentation: 'try' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[97,13] (indentation) Indentation: 'try' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[98,13] (indentation) Indentation: 'try' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[99] (sizes) LineLength: Line is longer than 100 characters (found 103).
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[99,13] (indentation) Indentation: 'try' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[101,13] (indentation) Indentation: 'try' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[102,13] (indentation) Indentation: 'try' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[103,13] (indentation) Indentation: 'try' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[104] (sizes) LineLength: Line is longer than 100 characters (found 102).
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[104,9] (indentation) Indentation: 'try rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[105,13] (indentation) Indentation: 'catch' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[107,13] (indentation) Indentation: 'catch' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[108,9] (indentation) Indentation: 'catch rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\registration\RegistrationService.java:[109,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\DuplicateRegistrationException.java:[4,1] (javadoc) MissingJavadocType: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\session\DuplicateRegistrationException.java:[5,5] (indentation) Indentation: 'ctor def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\DuplicateRegistrationException.java:[6,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\DuplicateRegistrationException.java:[7,5] (indentation) Indentation: 'ctor def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[9,1] (javadoc) MissingJavadocType: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\session\Session.java:[10,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[11,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[12,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[16,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[18,5] (indentation) Indentation: 'ctor def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[18,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\session\Session.java:[19,9] (indentation) Indentation: 'if' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[20,13] (indentation) Indentation: 'if' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\session\Session.java:[21,9] (indentation) Indentation: 'if rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[22,9] (indentation) Indentation: 'if' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[23,13] (indentation) Indentation: 'if' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\session\Session.java:[24,9] (indentation) Indentation: 'if rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[25,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[26,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[27,5] (indentation) Indentation: 'ctor def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[29] (sizes) LineLength: Line is longer than 100 characters (found 108).
+[WARNING] src\main\java\com\conference\session\Session.java:[29,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[29,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\session\Session.java:[30,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[31,9] (indentation) Indentation: 'try' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[32,13] (indentation) Indentation: 'if' has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\session\Session.java:[33] (sizes) LineLength: Line is longer than 100 characters (found 106).
+[WARNING] src\main\java\com\conference\session\Session.java:[33,17] (indentation) Indentation: 'if' child has incorrect indentation level 16, expected level should be 8.
+[WARNING] src\main\java\com\conference\session\Session.java:[34,13] (indentation) Indentation: 'if rcurly' has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\session\Session.java:[35,13] (indentation) Indentation: 'if' has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\session\Session.java:[36,17] (indentation) Indentation: 'if' child has incorrect indentation level 16, expected level should be 8.
+[WARNING] src\main\java\com\conference\session\Session.java:[37,13] (indentation) Indentation: 'if rcurly' has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\session\Session.java:[38,13] (indentation) Indentation: 'try' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\session\Session.java:[39,9] (indentation) Indentation: 'try rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[41,13] (indentation) Indentation: 'finally' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\session\Session.java:[42,9] (indentation) Indentation: 'finally rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[43,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[45,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[45,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\session\Session.java:[46,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[47,9] (indentation) Indentation: 'try' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[48,13] (indentation) Indentation: 'try' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\session\Session.java:[49,9] (indentation) Indentation: 'try rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[50,13] (indentation) Indentation: 'finally' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\session\Session.java:[51,9] (indentation) Indentation: 'finally rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[52,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[54,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[55,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[56,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[58,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[59,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[60,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[63,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[64,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[65,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[68,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\Session.java:[69,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\Session.java:[70,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\SessionFullException.java:[4,1] (javadoc) MissingJavadocType: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\session\SessionFullException.java:[5,5] (indentation) Indentation: 'ctor def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\SessionFullException.java:[6,9] (indentation) Indentation: 'ctor def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\SessionFullException.java:[7,5] (indentation) Indentation: 'ctor def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[7,1] (javadoc) MissingJavadocType: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[8,5] (indentation) Indentation: 'member def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[11,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[11,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[12,9] (indentation) Indentation: 'if' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[13,13] (indentation) Indentation: 'if' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[14,9] (indentation) Indentation: 'if rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[15,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[16,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[18,5] (indentation) Indentation: 'method def modifier' has incorrect indentation level 4, expected level should be 2.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[18,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[19,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[20,9] (indentation) Indentation: 'if' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[21,13] (indentation) Indentation: 'if' child has incorrect indentation level 12, expected level should be 6.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[22,9] (indentation) Indentation: 'if rcurly' has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[23,9] (indentation) Indentation: 'method def' child has incorrect indentation level 8, expected level should be 4.
+[WARNING] src\main\java\com\conference\session\SessionManager.java:[24,5] (indentation) Indentation: 'method def rcurly' has incorrect indentation level 4, expected level should be 2.
+[INFO] You have 296 Checkstyle violations. The maximum number of allowed violations is 100000.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  8.764 s
+[INFO] Finished at: 2026-12-21T09:27:46+05:00
+[INFO] ------------------------------------------------------------------------

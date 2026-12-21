@@ -1,5 +1,11 @@
 package com.conference.registration;
 
+import com.conference.records.RecordStore;
+import com.conference.records.RegistrationRecord;
+import com.conference.session.DuplicateRegistrationException;
+import com.conference.session.Session;
+import com.conference.session.SessionFullException;
+import com.conference.session.SessionManager;
 import java.util.concurrent.ArrayBlockingQueue;
 import java.util.concurrent.BlockingQueue;
 import java.util.concurrent.CompletableFuture;
@@ -7,13 +13,6 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.TimeUnit;
 import java.util.logging.Logger;
-
-import com.conference.records.RecordStore;
-import com.conference.records.RegistrationRecord;
-import com.conference.session.DuplicateRegistrationException;
-import com.conference.session.Session;
-import com.conference.session.SessionFullException;
-import com.conference.session.SessionManager;
 
 // Participant registration module, built as a producer-consumer:
 // submit() is the producer (puts requests on a queue), and a fixed pool of
@@ -25,7 +24,8 @@ public class RegistrationService {
     private static final long SHUTDOWN_TIMEOUT_SECONDS = 10;
 
     // Bounded queue: if consumers fall behind, producers wait instead of using unlimited memory.
-    private final BlockingQueue<RegistrationRequest> queue = new ArrayBlockingQueue<>(QUEUE_CAPACITY);
+    private final BlockingQueue<RegistrationRequest> queue =
+            new ArrayBlockingQueue<>(QUEUE_CAPACITY);
     private final ExecutorService consumers;
     private final int consumerCount;
     private final SessionManager sessionManager;
@@ -36,7 +36,8 @@ public class RegistrationService {
 
     // The service depends only on SessionManager and RecordStore (low coupling):
     // it does not know how sessions or records are stored inside.
-    public RegistrationService(SessionManager sessionManager, RecordStore recordStore, int consumerCount) {
+    public RegistrationService(SessionManager sessionManager, RecordStore recordStore,
+            int consumerCount) {
         if (consumerCount <= 0) {
             throw new IllegalArgumentException("Consumer count must be positive");
         }
@@ -96,12 +97,13 @@ public class RegistrationService {
         try {
             Session session = sessionManager.getSession(request.getSessionId());
             session.register(participant.getId()); // Session's lock protects capacity
-            RegistrationRecord rec = new RegistrationRecord(participant.getId(), participant.getName(),
-                    session.getId());
+            RegistrationRecord rec = new RegistrationRecord(
+                    participant.getId(), participant.getName(), session.getId());
             recordStore.add(rec);
             LOGGER.info(Thread.currentThread().getName() + " registered " + rec);
             request.getResult().complete(rec);
-        } catch (DuplicateRegistrationException | SessionFullException | IllegalArgumentException e) {
+        } catch (DuplicateRegistrationException | SessionFullException
+                | IllegalArgumentException e) {
             LOGGER.info(Thread.currentThread().getName() + " rejected " + participant.getId() + ": "
                     + e.getMessage());
             request.getResult().completeExceptionally(e);

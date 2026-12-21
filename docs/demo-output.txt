@@ -1,0 +1,69 @@
+=== 1) Modules: session management, registration, records ===
+Sessions: AI (capacity 5), CLOUD (capacity 3)
+Registration service with 3 consumer threads
+
+=== 2) Concurrent producer-consumer registration ===
+  [log] pool-1-thread-1 registered P1 (Participant1) -> CLOUD
+  [log] pool-1-thread-2 registered P2 (Participant2) -> AI
+  [log] pool-1-thread-3 registered P1 (Participant1) -> AI
+CONFIRMED P1 (Participant1) -> CLOUD
+CONFIRMED P1 (Participant1) -> AI
+CONFIRMED P2 (Participant2) -> AI
+  [log] pool-1-thread-3 registered P2 (Participant2) -> CLOUD
+CONFIRMED P2 (Participant2) -> CLOUD
+  [log] pool-1-thread-2 registered P3 (Participant3) -> CLOUD
+CONFIRMED P3 (Participant3) -> CLOUD
+  [log] pool-1-thread-1 registered P3 (Participant3) -> AI
+CONFIRMED P3 (Participant3) -> AI
+  [log] pool-1-thread-3 registered P4 (Participant4) -> AI
+CONFIRMED P4 (Participant4) -> AI
+  [log] pool-1-thread-1 registered P5 (Participant5) -> AI
+CONFIRMED P5 (Participant5) -> AI
+  [log] pool-1-thread-1 rejected P6: Session AI is full
+  [log] pool-1-thread-2 rejected P4: Session CLOUD is full
+REJECTED  Session AI is full
+REJECTED  Session CLOUD is full
+  [log] pool-1-thread-3 rejected P5: Session CLOUD is full
+  [log] pool-1-thread-1 rejected P6: Session CLOUD is full
+REJECTED  Session CLOUD is full
+  [log] pool-1-thread-2 rejected P7: Session AI is full
+REJECTED  Session AI is full
+REJECTED  Session CLOUD is full
+  [log] pool-1-thread-1 rejected P7: Session CLOUD is full
+  [log] pool-1-thread-3 rejected P8: Session CLOUD is full
+REJECTED  Session CLOUD is full
+REJECTED  Session CLOUD is full
+  [log] pool-1-thread-2 rejected P8: Session AI is full
+REJECTED  Session AI is full
+  [log] pool-1-thread-1 rejected P9: Session CLOUD is full
+REJECTED  Session CLOUD is full
+  [log] pool-1-thread-3 rejected P9: Session AI is full
+REJECTED  Session AI is full
+  [log] pool-1-thread-1 rejected P10: Session CLOUD is full
+REJECTED  Session CLOUD is full
+  [log] pool-1-thread-2 rejected P10: Session AI is full
+REJECTED  Session AI is full
+  [log] pool-1-thread-1 rejected P11: Session CLOUD is full
+REJECTED  Session CLOUD is full
+  [log] pool-1-thread-3 rejected P11: Session AI is full
+REJECTED  Session AI is full
+  [log] pool-1-thread-1 rejected P12: Session CLOUD is full
+REJECTED  Session CLOUD is full
+  [log] pool-1-thread-2 rejected P12: Session AI is full
+REJECTED  Session AI is full
+  [log] pool-1-thread-3 rejected P1: P1 already registered for AI
+REJECTED  P1 already registered for AI
+
+=== 3) Session capacity check (lock prevents overbooking) ===
+AI    : 5 / 5
+CLOUD : 3 / 3
+
+=== 4) Registration records ===
+P1 (Participant1) -> AI
+P1 (Participant1) -> CLOUD
+P2 (Participant2) -> AI
+P2 (Participant2) -> CLOUD
+P3 (Participant3) -> AI
+P3 (Participant3) -> CLOUD
+P4 (Participant4) -> AI
+P5 (Participant5) -> AI

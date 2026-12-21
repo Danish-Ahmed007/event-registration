@@ -1,0 +1,159 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------< com.conference:event-registration >------------------
+[INFO] Building event-registration 1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 24986 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ event-registration ---
+[INFO] Deleting C:\Users\Cyber Lab\Desktop\2023172\q1\target
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ event-registration ---
+[INFO] skip non existing resourceDirectory C:\Users\Cyber Lab\Desktop\2023172\q1\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ event-registration ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 10 source files with javac [debug target 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ event-registration ---
+[INFO] skip non existing resourceDirectory C:\Users\Cyber Lab\Desktop\2023172\q1\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ event-registration ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 2 source files with javac [debug target 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ event-registration ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.conference.registration.RegistrationServiceTest
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-2-thread-1 registered P1 (Ali) -> S1
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-2-thread-4 rejected P1: P1 already registered for S1
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-1 registered P1 (Name1) -> S1
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-4 registered P4 (Name4) -> S1
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-3 registered P3 (Name3) -> S1
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-2 registered P2 (Name2) -> S1
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-3 registered P7 (Name7) -> S1
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-4 registered P6 (Name6) -> S1
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-1 registered P5 (Name5) -> S1
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-4 registered P10 (Name10) -> S1
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-3 registered P9 (Name9) -> S1
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-2 registered P8 (Name8) -> S1
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-1 rejected P11: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-2 rejected P14: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-3 rejected P13: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-4 rejected P12: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-3 rejected P17: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-2 rejected P16: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-1 rejected P15: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-2 rejected P20: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-3 rejected P19: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-4 rejected P18: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-3 rejected P23: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-2 rejected P22: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-1 rejected P21: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-2 rejected P26: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-3 rejected P25: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-4 rejected P24: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-3 rejected P29: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-2 rejected P28: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-1 rejected P27: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-2 rejected P32: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-3 rejected P31: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-4 rejected P30: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-3 rejected P35: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-2 rejected P34: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-1 rejected P33: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-2 rejected P38: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-3 rejected P37: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-4 rejected P36: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-3 rejected P41: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-2 rejected P40: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-1 rejected P39: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-3 rejected P43: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-4 rejected P42: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-3 rejected P46: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-2 rejected P45: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-1 rejected P44: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-2 rejected P49: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-3 rejected P48: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-4 rejected P47: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-3-thread-1 rejected P50: Session S1 is full
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-4-thread-1 registered P1 (Ali) -> S1
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-5-thread-4 registered P1 (Ali) -> S1
+Dec 21, 2026 9:29:06 AM com.conference.registration.RegistrationService process
+INFO: pool-5-thread-2 rejected P2: Session S1 is full
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.485 s -- in com.conference.registration.RegistrationServiceTest
+[INFO] Running com.conference.session.SessionTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.conference.session.SessionTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.5.1:jar (default-jar) @ event-registration ---
+[INFO] Building jar: C:\Users\Cyber Lab\Desktop\2023172\q1\target\event-registration-1.0.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.958 s
+[INFO] Finished at: 2026-12-21T09:29:07+05:00
+[INFO] ------------------------------------------------------------------------
